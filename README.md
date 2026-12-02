@@ -36,7 +36,7 @@ CILO 4 — MVC, routing, Eloquent ORM, migrations, request validation, JSON APIs
 | 6 | RESTful routing conventions (code review) | 10 |
 
 ## How to work
-Fork → enable Actions → clone → `composer install` → implement → push → submit fork URL in Blackboard (Sunday 23:59, Week 14, +48h grace).
+Fork → enable Actions → clone → `composer install` → implement → push → submit fork URL in Blackboard.
 
 ## Run the tests locally
 ```bash
